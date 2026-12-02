@@ -82,7 +82,7 @@ Phân công này dành riêng cho Ca 3\. Các đầu ra Lab 3 và mốc trước
 
 ## INDIVIDUAL
 
-Mỗi người tự ghi việc thực tế đã làm và điều mình học được; các ô dưới đây chưa xác nhận hoàn thành công việc.
+Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
 ### @ngocsangnguyen
 
@@ -108,3 +108,6 @@ Mỗi người tự ghi việc thực tế đã làm và điều mình học đ�
 
 - **Phần tôi đã đóng góp** Điều phối vẽ lineage tay, đánh dấu bước làm đổi số và người cần báo. Chạy lineage.py --tac-dong thanh_toan để trả lời câu 2, chạy --ghi và ghi khác biệt giữa bản tự động với bản vẽ tay. Ca 3 trình bày.
 - **Điều tôi học được** Lineage tự động thiếu cạnh su_kien_ung_dung -> chuyen_di vì bước đó do app làm, không có trong SQL. Tool cũng chỉ vẽ mức bảng nên không thấy cột don_vi bị bỏ qua. Giống ca Citigroup, có công cụ rồi vẫn cần người hiểu nghiệp vụ.
+
+
+Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
