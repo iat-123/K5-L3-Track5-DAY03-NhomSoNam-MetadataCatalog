@@ -9,20 +9,19 @@ Quy tắc, kiểm tra tự động sẽ báo lỗi nếu sai:
 - Owner là **một chức danh**, không phải một đơn vị. IT và Data Engineering là custodian, không làm owner.
 - Cột “Dữ liệu cá nhân” ghi **Có** hoặc **Không**.
 - Mỗi bộ dữ liệu xuất hiện trong một sơ đồ lineage phải có một dòng ở đây.
-- Mô tả do AI viết mà chưa ai duyệt: mở đầu bằng `[AI, chưa duyệt]`. Dòng đó chưa được tính là đã có mô tả.
 
 | Bộ dữ liệu | Mô tả | Owner | Steward | Custodian | Dữ liệu cá nhân | CDE | Nguồn tạo ra |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| su_kien_ung_dung | | | | | | | Ứng dụng đặt xe |
-| chuyen_di | | | | | | | Ứng dụng đặt xe |
-| thanh_toan | | | | | | | Hệ thống thanh toán |
-| stg_chuyen_di | | | | | | | du-lieu/sql/01_stg_chuyen_di.sql |
-| stg_thanh_toan | | | | | | | du-lieu/sql/02_stg_thanh_toan.sql |
-| doanh_thu_theo_kenh | | | | | | | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
-| dashboard_doanh_thu | | | | | | | du-lieu/sql/04_dashboard_doanh_thu.sql |
-| phan_bo_ngan_sach | | | | | | | du-lieu/sql/05_phan_bo_ngan_sach.sql |
-| tai_xe_ung_dung | | | | | Có | | Ứng dụng tài xế |
-| tai_xe_ho_so | | | | | Có | | Nhóm Quản lý tài xế |
-| tai_xe_thanh_toan | | | | | Có | | Hệ thống thanh toán |
+| su_kien_ung_dung | Nhật ký sự kiện của app, 1 dòng = 1 sự kiện (đặt, nhận, đón, kết thúc, hủy) của 1 chuyến | Trưởng khối Vận hành | Steward dữ liệu chuyến đi | Trưởng đội ứng dụng đặt xe | Không | loai, luc | Ứng dụng đặt xe |
+| chuyen_di | 1 dòng = 1 chuyến (cả hoàn thành lẫn hủy), có khách, tài xế, kênh, giờ đặt/kết thúc, giá cước VND | Trưởng khối Vận hành | Steward dữ liệu chuyến đi | Trưởng Data Engineering | Có | trang_thai, ket_thuc_luc, kenh, gia_cuoc_vnd | Ứng dụng đặt xe |
+| thanh_toan | 1 dòng = 1 lần thu tiền cho 1 chuyến. Chú ý cột don_vi: có cả VND và nghin_VND | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | so_tien, don_vi, trang_thai, hoan_tien_luc | Hệ thống thanh toán |
+| stg_chuyen_di | chuyen_di nhưng chỉ giữ chuyến hoan_thanh, bỏ cột khách | Trưởng khối Vận hành | Steward dữ liệu chuyến đi | Trưởng Data Engineering | Có | kenh, ket_thuc_luc, gia_cuoc_vnd | du-lieu/sql/01_stg_chuyen_di.sql |
+| stg_thanh_toan | thanh_toan nhưng chỉ giữ dòng thanh_cong. Chưa đổi đơn vị, so_tien vẫn có thể là nghìn đồng | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | so_tien, don_vi | du-lieu/sql/02_stg_thanh_toan.sql |
+| doanh_thu_theo_kenh | 1 dòng = 1 ngày x 1 kênh: số chuyến và tổng tiền. Đang cộng so_tien mà không xem don_vi | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | doanh_thu_vnd, so_chuyen, kenh | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
+| dashboard_doanh_thu | 1 dòng = 1 tuần x 1 kênh: số chuyến, doanh thu, % so với tuần trước. Ban điều hành + Marketing xem sáng thứ 2 | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng nhóm Phân tích kinh doanh | Không | doanh_thu_vnd, thay_doi_pct | du-lieu/sql/04_dashboard_doanh_thu.sql |
+| phan_bo_ngan_sach | Tỷ lệ % ngân sách quảng cáo tuần sau cho từng kênh, theo doanh thu tuần gần nhất | Trưởng Marketing | Steward dữ liệu doanh thu | Trưởng nhóm Phân tích kinh doanh | Không | ty_le_ngan_sach_pct | du-lieu/sql/05_phan_bo_ngan_sach.sql |
+| tai_xe_ung_dung | Hồ sơ tài xế do tài xế tự khai trên ứng dụng; có bản ghi trùng mã `-B` | Trưởng nhóm Quản lý tài xế | Steward dữ liệu tài xế | Data Engineering | Có | | Ứng dụng tài xế |
+| tai_xe_ho_so | Hồ sơ tài xế đã đối chiếu giấy tờ | Trưởng nhóm Quản lý tài xế | Steward dữ liệu tài xế | Data Engineering | Có | | Nhóm Quản lý tài xế |
+| tai_xe_thanh_toan | Thông tin nhận tiền của tài xế trong hệ thống thanh toán | Trưởng nhóm Quản lý tài xế | Steward dữ liệu tài xế | Data Engineering | Có | | Hệ thống thanh toán |
 
 Cột CDE: ghi tên các cột là phần tử dữ liệu trọng yếu (sai thì ảnh hưởng lớn, hoặc vào báo cáo quan trọng), ví dụ `gia_cuoc_vnd`.
