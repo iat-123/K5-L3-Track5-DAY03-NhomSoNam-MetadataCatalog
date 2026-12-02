@@ -29,4 +29,5 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- Thiếu cạnh su_kien_ung_dung -> chuyen_di so với bản vẽ tay. chuyen_di do app ghi ra, không qua SQL nên tool không đọc được.
+- Tool chỉ vẽ mức bảng, không thấy bước 03 bỏ qua cột don_vi (chỗ gây lỗi doi_tac tuần 23/11). Còn lại 6 cạnh giống bản vẽ tay.
