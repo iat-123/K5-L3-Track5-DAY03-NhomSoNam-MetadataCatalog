@@ -88,10 +88,11 @@ Phân công này dành riêng cho Ca 3. Các đầu ra Lab 3 và mốc trước 
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @daothithuphuong-1801
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp**: Viết 2 thuật ngữ chính "Chuyến hoàn thành", "Doanh thu theo kênh" và thêm cho đủ 11 thuật ngữ. Đối chiếu 3 file trong du-lieu/sql/phan-tich/ với số Long chạy để giải thích câu 4. Điền mục Glossary & catalog trong charter. Ca 1 làm trưởng nhóm.
+- **Điều tôi học được**: Ba con số 5.083, 4.894, 5.247 đều đúng, chỉ là ba khối đếm ba sự kiện khác nhau. Giống ca PHE, dữ liệu không sai mà định nghĩa thiếu khoảng thời gian. Cách xử lý là đặt tên riêng cho từng cách đếm, không ép ai đổi số.
+
 
 ### @CapybaraSlayer96
 
