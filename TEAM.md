@@ -106,5 +106,5 @@ Mỗi người tự ghi việc thực tế đã làm và điều mình học đ�
 
 ### @iat-123
 
-- **Phần tôi đã đóng góp:** Chưa tự cập nhật.
-- **Điều tôi học được:** Chưa tự cập nhật.
+- **Phần tôi đã đóng góp** Điều phối vẽ lineage tay, đánh dấu bước làm đổi số và người cần báo. Chạy lineage.py --tac-dong thanh_toan để trả lời câu 2, chạy --ghi và ghi khác biệt giữa bản tự động với bản vẽ tay. Ca 3 trình bày.
+- **Điều tôi học được** Lineage tự động thiếu cạnh su_kien_ung_dung -> chuyen_di vì bước đó do app làm, không có trong SQL. Tool cũng chỉ vẽ mức bảng nên không thấy cột don_vi bị bỏ qua. Giống ca Citigroup, có công cụ rồi vẫn cần người hiểu nghiệp vụ.
