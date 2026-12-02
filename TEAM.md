@@ -96,8 +96,8 @@ Mỗi người tự ghi việc thực tế đã làm và điều mình học đ�
 
 ### @doanlong9304
 
-- **Phần tôi đã đóng góp:** Chưa tự cập nhật.
-- **Điều tôi học được:** Chưa tự cập nhật.
+- **Phần tôi đã đóng góp:** Chạy tao_du_lieu.py, chay_pipeline.py, đọc SQL và trả lời câu 1, 3: tìm ra 67 thanh toán HK02 ghi nghin_VND làm doi_tac tuần 23/11 "giảm" 18,9%, còn doanh_nghiep tuần 16/11 là giảm thật. Gộp 4 câu và phiếu chấm vào lab-catalog.md, chạy labkit ở 2 mốc. Ca 2 làm trưởng nhóm, Ca 3 làm thư ký.
+- **Điều tôi học được:** Hai mức giảm gần bằng nhau (18,9% và 18,4%) nhưng một cái là lỗi, một cái là thật. Phải nhìn thêm số chuyến và đơn vị tiền mới phân biệt được, nhìn mỗi doanh thu thì không thấy gì.
 
 ### @CapybaraSlayer96
 
