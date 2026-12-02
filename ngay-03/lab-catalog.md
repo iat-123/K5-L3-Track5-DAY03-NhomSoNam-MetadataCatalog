@@ -27,9 +27,9 @@
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Thuật ngữ đủ ba thành phần | | |
-| Người duyệt đúng tầng | | |
-| Catalog có owner nghiệp vụ | | |
-| Lineage và lỗi | | |
-| Hợp đồng kiểm tra được | | |
-| Tổng | 0/100 | |
+| Thuật ngữ đủ ba thành phần | 20 | Cả 2 thuật ngữ đều có sự kiện, thời gian, nguồn, có cả cột không tính |
+| Người duyệt đúng tầng | 20 | Thuật ngữ dùng chung thì Chủ tịch hội đồng dữ liệu ký, không ghi hội đồng |
+| Catalog có owner nghiệp vụ | 20 | 8/8 dòng owner là chức danh nghiệp vụ, DE chỉ là custodian |
+| Lineage và lỗi | 20 | Đủ 7 cạnh, không cạnh sai; tách được lỗi (doi_tac) với giảm thật (doanh_nghiep) |
+| Hợp đồng kiểm tra được | 20 | Có VND, ngưỡng là số, báo trước 14 ngày |
+| Tổng | 100/100 | |

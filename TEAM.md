@@ -93,4 +93,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
 
+### @CapybaraSlayer96
+
+- **Phần tôi đã đóng góp** Viết hợp đồng dữ liệu chuyen_di: ý nghĩa và đơn vị của gia_cuoc_vnd, 3 quy tắc chất lượng có ngưỡng số, báo trước 14 ngày, người duyệt và người nhận thông báo của 4 bên dùng. Làm quan sát viên, chấm phiếu 5 tiêu chí. Ca 2 trình bày.
+- **Điều tôi học được** Quy tắc "gia_cuoc_vnd từ 10.000 đến 5.000.000" nghe đơn giản nhưng đủ bắt được lỗi ghi theo nghìn đồng. Nhưng lỗi tuần này lại nằm ở thanh_toan chứ không phải chuyen_di, nên bảng nào bên khác dùng thì đều cần hợp đồng.
+
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
